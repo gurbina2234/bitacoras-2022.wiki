@@ -1,0 +1,4 @@
+En esta clase todos los de mi grupo estuvieron presentes y pudimos avanzar más en el código del duckiebot, adjuntado aquí abajo. Tuvimos una buena dinámica de grupo y avanzamos un poquito más rápido gracias al documento que subió un aux así que muchas gracias por eso!. 
+En el momento de hacer el test de manejo el joystick del bot no funcionaba muy bien (se le queda pegado el botón para dirigir el robot) por lo que costaba manejarlo y también falta precisar algunas cosas en el código que hicimos para que funcione perfectamente.
+<img width="1094" alt="Captura de Pantalla 2022-09-04 a la(s) 23 22 44" src="https://user-images.githubusercontent.com/111938293/188354652-33cd923e-eb5b-4137-8f81-30f478eb865e.png">
+<img width="989" alt="Captura de Pantalla 2022-09-04 a la(s) 23 22 51" src="https://user-images.githubusercontent.com/111938293/188354685-935511a4-3c62-44d1-84e4-6bdf7eb32589.png">
